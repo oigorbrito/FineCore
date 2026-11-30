@@ -1,0 +1,63 @@
+   Compiling orcacode v0.12.0 (/home/igorb/finecore-reconcile/main/crates/cli)
+warning: unused import: `std::process::Command`
+ --> crates/cli/src/tui/clipboard_image.rs:3:5
+  |
+3 | use std::process::Command;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `PNG_MAGIC` is never used
+ --> crates/cli/src/tui/clipboard_image.rs:6:7
+  |
+6 | const PNG_MAGIC: &[u8] = b"\x89PNG\r\n\x1a\n";
+  |       ^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `interpret` is never used
+  --> crates/cli/src/tui/clipboard_image.rs:45:4
+   |
+45 | fn interpret(success: bool, bytes: Vec<u8>, stderr: &[u8]) -> Result<Option<Vec<u8>>, String> {
+   |    ^^^^^^^^^
+
+warning: `orcacode` (bin "finecore") generated 3 warnings (run `cargo fix --bin "finecore" -p orcacode` to apply 1 suggestion)
+warning: `orcacode` (bin "orcacode") generated 3 warnings (3 duplicates)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 34.32s
+     Running tests/headless_provider_errors.rs (/home/igorb/finecore-reconcile/target/debug/deps/headless_provider_errors-6ee4f392eeb8f421)
+
+running 3 tests
+test headless_401_preserves_ndjson_and_exit_status ... FAILED
+test headless_429_preserves_ndjson_and_exit_status ... FAILED
+test headless_403_unwraps_nested_provider_message ... FAILED
+
+failures:
+
+---- headless_401_preserves_ndjson_and_exit_status stdout ----
+
+thread 'headless_401_preserves_ndjson_and_exit_status' (1526) panicked at crates/cli/tests/headless_provider_errors.rs:74:5:
+error: model error: authentication failed: HTTP 401: {"error":{"message":"Invalid synthetic key"}}
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- headless_429_preserves_ndjson_and_exit_status stdout ----
+
+thread 'headless_429_preserves_ndjson_and_exit_status' (1528) panicked at crates/cli/tests/headless_provider_errors.rs:74:5:
+error: model error: request failed: provider HTTP error: {"status":429,"code":null,"retry_after":{"secs":0,"nanos":0},"message":"{\"error\":{\"message\":\"Synthetic rate limit\"}}"}
+
+
+---- headless_403_unwraps_nested_provider_message stdout ----
+
+thread 'headless_403_unwraps_nested_provider_message' (1527) panicked at crates/cli/tests/headless_provider_errors.rs:75:5:
+error: model error: request failed: provider HTTP error: {"status":403,"code":null,"retry_after":{"secs":0,"nanos":0},"message":"{\"error\":{\"message\":\"{\\\"error\\\":{\\\"message\\\":\\\"Synthetic region denied\\\"}}\"}}"}
+
+
+
+failures:
+    headless_401_preserves_ndjson_and_exit_status
+    headless_403_unwraps_nested_provider_message
+    headless_429_preserves_ndjson_and_exit_status
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+error: test failed, to rerun pass `-p orcacode --test headless_provider_errors`

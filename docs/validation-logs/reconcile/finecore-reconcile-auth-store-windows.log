@@ -1,0 +1,35 @@
+warning: unused import: `std::process::Command`
+ --> crates\cli\src\tui\clipboard_image.rs:3:5
+  |
+3 | use std::process::Command;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `write_private` is never used
+   --> crates\cli\src\config\storage.rs:529:4
+    |
+529 | fn write_private(path: &Path, body: &str) -> io::Result<()> {
+    |    ^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: associated function `empty` is never used
+   --> crates\cli\src\mcp\plugins.rs:103:19
+    |
+ 10 | impl PluginSnapshot {
+    | ------------------- associated function in this implementation
+...
+103 |     pub(super) fn empty() -> Self {
+    |                   ^^^^^
+
+warning: `orcacode` (bin "finecore" test) generated 3 warnings (run `cargo fix --bin "finecore" -p orcacode --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.42s
+     Running unittests src\finecore.rs (D:/projetos/finecore-codex-browser/target\debug\deps\finecore-63f9aebf22f454b5.exe)
+
+running 2 tests
+test auth::store::tests::refuses_relative_credential_paths ... ok
+test auth::store::tests::sidecar_lock_survives_atomic_replacement_and_creates_parent ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 672 filtered out; finished in 0.07s
+

@@ -1,0 +1,33 @@
+   Compiling orcacode v0.12.0 (/home/igorb/finecore-reconcile/193/crates/cli)
+warning: unused import: `std::process::Command`
+ --> crates/cli/src/tui/clipboard_image.rs:3:5
+  |
+3 | use std::process::Command;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `orcacode` (bin "finecore" test) generated 1 warning (run `cargo fix --bin "finecore" -p orcacode --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 18s
+     Running unittests src/finecore.rs (/home/igorb/finecore-reconcile/target/debug/deps/finecore-c9d93e7fa0da8dac)
+
+running 14 tests
+test auth::openai_codex::process_tests::refresh_child ... ok
+test auth::openai_codex::process_tests::terminated_lock_holder_does_not_block_other_processes ... 
+running 1 test
+ok
+test auth::openai_codex::process_tests::two_os_processes_exchange_a_rotating_refresh_token_once ... ok
+test auth::openai_codex::process_tests::two_os_processes_recover_unauthorized_and_reuse_rotation ... ok
+test auth::openai_codex::tests::atomic_persistence_preserves_unknown_fields ... ok
+test auth::openai_codex::tests::cancelled_caller_still_persists_rotated_token ... ok
+test auth::openai_codex::tests::decodes_expiry_and_distinguishes_malformed_auth ... ok
+test auth::openai_codex::tests::failed_refresh_releases_lock_for_retry ... ok
+test auth::openai_codex::tests::forced_refresh_reuses_concurrent_rotation ... ok
+test auth::openai_codex::tests::independent_sources_reuse_rotated_token ... ok
+test auth::openai_codex::tests::missing_auth_is_distinct_and_actionable ... ok
+test auth::openai_codex::tests::refresh_contract_matches_official_codex_json_shape ... ok
+test auth::openai_codex::tests::unauthorized_recovery_coordinates_independent_sources ... ok
+test auth::openai_codex::tests::unauthorized_recovery_reuses_a_concurrently_rotated_token ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 665 filtered out; finished in 1.61s
+

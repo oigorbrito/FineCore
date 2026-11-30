@@ -1,0 +1,22 @@
+   Compiling orca-harness-tool-extensions v0.12.0 (/home/igorb/finecore-reconcile/main/crates/tool-extensions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.57s
+     Running tests/mcp_stdio_portable.rs (/home/igorb/finecore-reconcile/target/debug/deps/mcp_stdio_portable-5f0312128ac8e944)
+
+running 1 test
+test real_child_post_handshake_exit_is_connection_error ... FAILED
+
+failures:
+
+---- real_child_post_handshake_exit_is_connection_error stdout ----
+
+thread 'real_child_post_handshake_exit_is_connection_error' (582) panicked at crates/tool-extensions/tests/mcp_stdio_portable.rs:137:5:
+ToolError { message: "spawn failed: Broken pipe (os error 32)" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    real_child_post_handshake_exit_is_connection_error
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.20s
+
+error: test failed, to rerun pass `-p orca-harness-tool-extensions --test mcp_stdio_portable`

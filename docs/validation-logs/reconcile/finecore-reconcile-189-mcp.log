@@ -1,0 +1,113 @@
+   Compiling serde_core v1.0.229
+   Compiling tokio v1.53.1
+   Compiling serde v1.0.229
+   Compiling zerocopy v0.8.56
+   Compiling futures-util v0.3.34
+   Compiling zerocopy-derive v0.8.56
+   Compiling crossbeam-utils v0.8.22
+   Compiling futures-channel v0.3.34
+   Compiling crossbeam-epoch v0.9.20
+   Compiling autocfg v1.5.1
+   Compiling crossbeam-deque v0.8.7
+   Compiling num-traits v0.2.19
+   Compiling serde_json v1.0.151
+   Compiling rayon-core v1.13.0
+   Compiling regex-automata v0.4.18
+   Compiling hyper v1.11.0
+   Compiling half v2.7.1
+   Compiling anstyle v1.0.14
+   Compiling ciborium-io v0.2.2
+   Compiling plotters-backend v0.3.7
+   Compiling clap_lex v1.1.0
+   Compiling hyper-util v0.1.20
+   Compiling plotters-svg v0.3.7
+   Compiling clap_builder v4.6.6
+   Compiling ciborium-ll v0.2.2
+   Compiling tower v0.5.3
+   Compiling tokio-rustls v0.26.4
+   Compiling regex v1.13.1
+   Compiling itertools v0.10.5
+   Compiling tokio-util v0.7.19
+   Compiling cast v0.3.0
+   Compiling futures-io v0.3.34
+   Compiling futures v0.3.31
+   Compiling criterion-plot v0.5.0
+   Compiling hyper-rustls v0.27.9
+   Compiling ahash v0.8.12
+   Compiling tower-http v0.6.11
+   Compiling rayon v1.12.0
+   Compiling plotters v0.3.7
+   Compiling ciborium v0.2.2
+   Compiling clap v4.6.6
+   Compiling serde_urlencoded v0.7.1
+   Compiling tinytemplate v1.2.1
+   Compiling is-terminal v0.4.17
+   Compiling oorandom v11.1.5
+   Compiling anes v0.1.6
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling criterion v0.5.1
+   Compiling html-to-markdown-rs v3.11.3
+   Compiling orca-harness-core v0.12.0 (D:\projetos\finecore-reconcile-189\crates\harness-core)
+   Compiling reqwest v0.12.28
+   Compiling orca-harness-tool-extensions v0.12.0 (D:\projetos\finecore-reconcile-189\crates\tool-extensions)
+warning: unused import: `std::collections::BTreeMap`
+   --> crates\tool-extensions\src\plugin_hooks.rs:446:9
+    |
+446 |     use std::collections::BTreeMap;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `std::time::Duration`
+   --> crates\tool-extensions\src\plugin_hooks.rs:447:9
+    |
+447 |     use std::time::Duration;
+    |         ^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `orca_harness_core::Extension`
+   --> crates\tool-extensions\src\plugin_hooks.rs:449:9
+    |
+449 |     use orca_harness_core::Extension;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused imports: `ProcessEnvironment` and `StdioLaunch`
+   --> crates\tool-extensions\src\plugin_hooks.rs:452:22
+    |
+452 |     use crate::mcp::{ProcessEnvironment, StdioLaunch};
+    |                      ^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^
+
+warning: function `call` is never used
+   --> crates\tool-extensions\src\plugin_hooks.rs:471:8
+    |
+471 |     fn call() -> ToolCall {
+    |        ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `orca-harness-tool-extensions` (lib test) generated 5 warnings (run `cargo fix --lib -p orca-harness-tool-extensions --tests` to apply 4 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2m 16s
+     Running unittests src\lib.rs (D:/projetos/finecore-codex-browser/target\debug\deps\orca_harness_tool_extensions-568c38c209191298.exe)
+
+running 19 tests
+test agent_plugins::mcp::tests::agent_plugin_reserved_env_names_follow_platform_semantics ... ok
+test mcp::catalog::tests::feature_actions_map_to_exact_mcp_methods ... ok
+test mcp::catalog::tests::feature_actions_require_their_advertised_capabilities ... ok
+test mcp::catalog::tests::interface_inputs_reject_invalid_optional_values_and_irrelevant_fields ... ok
+test mcp::catalog::tests::search_falls_back_to_partial_matches_for_natural_language_queries ... ok
+test mcp::catalog::tests::search_normalizes_separators_and_basic_plurals ... ok
+test mcp::catalog::tests::search_ranks_exact_name_terms_above_description_and_plural_fallbacks ... ok
+test mcp::catalog::tests::search_schema_and_runtime_share_a_ten_result_default ... ok
+test mcp::client::tests::call_output_joins_text_and_prefers_structured_content ... ok
+test mcp::client::tests::call_output_moves_images_out_of_the_text ... ok
+test mcp::client::tests::call_output_rejects_malformed_results ... ok
+test mcp::client::tests::call_output_surfaces_is_error_as_a_tool_error ... ok
+test mcp::client::tests::duplicate_tool_names_are_rejected ... ok
+test mcp::client::tests::initialize_requires_the_supported_version_and_valid_capabilities ... ok
+test mcp::client::tests::sanitized_launch_environment_allows_runtime_essentials_but_not_secrets ... ok
+test mcp::client::tests::tool_list_prefixes_names_and_requires_input_schemas ... ok
+test mcp::client::tests::tool_list_rejects_malformed_results ... ok
+test mcp::client::tests::tool_page_parses_and_validates_next_cursor ... ok
+test mcp::wire::tests::stdio_io_errors_after_spawn_are_protocol_errors ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 36 filtered out; finished in 0.01s
+

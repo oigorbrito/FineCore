@@ -1,0 +1,29 @@
+   Compiling syn v3.0.3
+   Compiling windows-sys v0.61.2
+   Compiling smallvec v1.15.2
+   Compiling parking_lot_core v0.9.12
+   Compiling parking_lot v0.12.5
+   Compiling serde_derive v1.0.229
+   Compiling tokio-macros v2.7.2
+   Compiling socket2 v0.6.5
+   Compiling mio v1.2.2
+   Compiling memchr v2.8.3
+   Compiling tokio v1.53.1
+   Compiling serde_json v1.0.151
+   Compiling serde v1.0.229
+   Compiling thiserror-impl v2.0.20
+   Compiling thiserror v2.0.20
+   Compiling tokio-util v0.7.19
+   Compiling async-trait v0.1.92
+   Compiling orca-harness-dag v0.12.0 (D:\projetos\finecore-reconcile-main\crates\harness-dag)
+   Compiling orca-harness-core v0.12.0 (D:\projetos\finecore-reconcile-main\crates\harness-core)
+   Compiling orca-harness-tools v0.12.0 (D:\projetos\finecore-reconcile-main\crates\tools)
+   Compiling orca-harness-sandbox-providers v0.12.0 (D:\projetos\finecore-reconcile-main\crates\sandbox-providers)
+error[E0433]: cannot find `unix` in `os`
+   --> crates\sandbox-providers\src\local\protect.rs:142:18
+    |
+142 |         std::os::unix::fs::symlink(&outside, &link).unwrap();
+    |                  ^^^^ could not find `unix` in `os`
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `orca-harness-sandbox-providers` (lib test) due to 1 previous error

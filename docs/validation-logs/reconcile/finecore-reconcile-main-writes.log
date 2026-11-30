@@ -1,0 +1,80 @@
+ Downloading crates ...
+  Downloaded fallible-streaming-iterator v0.1.9
+  Downloaded httpdate v1.0.3
+  Downloaded fallible-iterator v0.3.0
+  Downloaded pkg-config v0.3.34
+  Downloaded rusqlite v0.40.2
+  Downloaded uuid v1.26.1
+  Downloaded vcpkg v0.2.15
+  Downloaded libsqlite3-sys v0.38.2
+   Compiling syn v2.0.119
+   Compiling serde_json v1.0.151
+   Compiling pkg-config v0.3.34
+   Compiling vcpkg v0.2.15
+   Compiling libsqlite3-sys v0.38.2
+   Compiling tracing v0.1.44
+   Compiling getrandom v0.4.3
+   Compiling hyper-util v0.1.20
+   Compiling synstructure v0.13.2
+   Compiling zerocopy-derive v0.8.56
+   Compiling zerofrom-derive v0.1.7
+   Compiling zerofrom v0.1.8
+   Compiling yoke-derive v0.8.2
+   Compiling zerocopy v0.8.56
+   Compiling yoke v0.8.3
+   Compiling zerovec v0.11.8
+   Compiling tinystr v0.8.4
+   Compiling icu_locale_core v2.3.0
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling icu_provider v2.3.0
+   Compiling icu_collections v2.3.0
+   Compiling icu_properties v2.3.0
+   Compiling icu_normalizer v2.3.0
+   Compiling half v2.7.1
+   Compiling orca-harness-core v0.12.0 (/home/igorb/finecore-reconcile/main/crates/harness-core)
+   Compiling idna_adapter v1.2.2
+   Compiling idna v1.1.0
+   Compiling url v2.5.8
+   Compiling regex-syntax v0.8.11
+   Compiling ciborium-ll v0.2.2
+   Compiling regex-automata v0.4.18
+   Compiling hyper-rustls v0.27.9
+   Compiling tower-http v0.6.11
+   Compiling fallible-streaming-iterator v0.1.9
+   Compiling fallible-iterator v0.3.0
+   Compiling reqwest v0.12.28
+   Compiling rusqlite v0.40.2
+   Compiling uuid v1.26.1
+   Compiling regex v1.13.1
+   Compiling ciborium v0.2.2
+   Compiling orca-harness-provider-auth v0.12.0 (/home/igorb/finecore-reconcile/main/crates/provider-auth)
+   Compiling tinytemplate v1.2.1
+   Compiling orca-harness-dag v0.12.0 (/home/igorb/finecore-reconcile/main/crates/harness-dag)
+   Compiling fastrand v2.5.0
+   Compiling httpdate v1.0.3
+   Compiling criterion v0.5.1
+   Compiling orca-harness-model-providers v0.12.0 (/home/igorb/finecore-reconcile/main/crates/model-providers)
+   Compiling orca-harness-extensions v0.12.0 (/home/igorb/finecore-reconcile/main/crates/extensions)
+   Compiling orca-harness-tools v0.12.0 (/home/igorb/finecore-reconcile/main/crates/tools)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 46.05s
+     Running tests/tools.rs (/home/igorb/finecore-reconcile/target/debug/deps/tools-61f31b7123afa852)
+
+running 1 test
+test hundred_concurrent_file_writes_all_land ... FAILED
+
+failures:
+
+---- hundred_concurrent_file_writes_all_land stdout ----
+
+thread 'hundred_concurrent_file_writes_all_land' (2203) panicked at crates/tools/tests/tools/files_and_shell.rs:341:78:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    hundred_concurrent_file_writes_all_land
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 57 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `-p orca-harness-tools --test tools`

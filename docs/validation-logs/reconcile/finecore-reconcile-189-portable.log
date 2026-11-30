@@ -1,0 +1,13 @@
+   Compiling orca-harness-tool-extensions v0.12.0 (D:\projetos\finecore-reconcile-189\crates\tool-extensions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.04s
+     Running tests\mcp_stdio_portable.rs (D:/projetos/finecore-codex-browser/target\debug\deps\mcp_stdio_portable-8c25d2ba90a05a5c.exe)
+
+running 5 tests
+test real_child_cancellation_invalidates_connection ... ok
+test real_child_exit_is_protocol_but_missing_executable_is_spawn ... ok
+test real_child_handshake_selection_and_call ... ok
+test real_child_post_handshake_exit_is_connection_error ... ok
+test stdio_child ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.68s
+

@@ -1,0 +1,31 @@
+   Compiling orca-harness-tool-extensions v0.12.0 (/home/igorb/finecore-reconcile/main/crates/tool-extensions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 12.99s
+     Running tests/mcp_stdio.rs (/home/igorb/finecore-reconcile/target/debug/deps/mcp_stdio-88f9480bdda8a321)
+
+running 13 tests
+test a_command_that_exits_immediately_fails_the_handshake ... ok
+test cancellation_closes_the_connection_instead_of_leaving_a_stale_exchange ... ok
+test cancellation_terminates_the_spawned_mcp_child ... ok
+test catalog_rejects_cross_server_generated_name_collisions ... ok
+test catalog_reorder_controls_search_ties_without_reconnecting ... ok
+test compatibility_connect_preserves_the_inherited_environment ... ok
+test connects_lists_and_calls_through_a_stdio_server ... ok
+test deadline_closes_the_connection_instead_of_leaving_a_stale_exchange ... ok
+test empty_and_unspawnable_commands_are_errors ... ok
+test follows_all_tool_list_pages ... ok
+test search_requires_deliberate_terms_and_filters_metadata ... ok
+test selection_reaches_the_next_provider_request_without_core_changes ... ok
+test structured_stdio_launch_uses_literal_args_cwd_and_sanitized_env ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/mcp_stdio_portable.rs (/home/igorb/finecore-reconcile/target/debug/deps/mcp_stdio_portable-5f0312128ac8e944)
+
+running 4 tests
+test real_child_cancellation_invalidates_connection ... ok
+test real_child_exit_is_protocol_but_missing_executable_is_spawn ... ok
+test real_child_handshake_selection_and_call ... ok
+test stdio_child ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

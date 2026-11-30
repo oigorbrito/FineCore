@@ -1,0 +1,167 @@
+ Downloading crates ...
+  Downloaded ident_case v1.0.1
+  Downloaded darling_macro v0.24.0
+  Downloaded castaway v0.2.4
+  Downloaded bit-set v0.8.0
+  Downloaded adler2 v2.0.1
+  Downloaded fnv v1.0.7
+  Downloaded custom_error v1.9.2
+  Downloaded instability v0.3.13
+  Downloaded lru v0.12.5
+  Downloaded bincode v1.3.3
+  Downloaded cassowary v0.3.0
+  Downloaded heck v0.5.0
+  Downloaded indoc v2.0.7
+  Downloaded bit-vec v0.8.0
+  Downloaded foldhash v0.1.5
+  Downloaded paste v1.0.15
+  Downloaded crc32fast v1.5.0
+  Downloaded allocator-api2 v0.2.21
+  Downloaded signal-hook-mio v0.2.5
+  Downloaded darling v0.24.0
+  Downloaded rustversion v1.0.23
+  Downloaded miniz_oxide v0.8.9
+  Downloaded strum v0.26.3
+  Downloaded strsim v0.11.1
+  Downloaded flate2 v1.1.9
+  Downloaded smawk v0.3.3
+  Downloaded darling_core v0.24.0
+  Downloaded strum_macros v0.26.4
+  Downloaded simd-adler32 v0.3.10
+  Downloaded syntect-tui v3.0.6
+  Downloaded unicode-linebreak v0.1.5
+  Downloaded compact_str v0.8.2
+  Downloaded fancy-regex v0.16.2
+  Downloaded static_assertions v1.1.0
+  Downloaded unicode-truncate v1.1.0
+  Downloaded signal-hook v0.3.18
+  Downloaded textwrap v0.16.2
+  Downloaded hashbrown v0.15.5
+  Downloaded crossterm v0.28.1
+  Downloaded itertools v0.13.0
+  Downloaded unicode-segmentation v1.13.3
+  Downloaded unicode-width v0.1.14
+  Downloaded unicode-width v0.2.0
+  Downloaded rustix v0.38.44
+  Downloaded ratatui v0.29.0
+  Downloaded syntect v5.3.0
+  Downloaded linux-raw-sys v0.4.15
+   Compiling mio v1.2.2
+   Compiling serde v1.0.229
+   Compiling tokio v1.53.1
+   Compiling bitflags v2.13.1
+   Compiling rustversion v1.0.23
+   Compiling futures-util v0.3.34
+   Compiling serde_json v1.0.151
+   Compiling regex-automata v0.4.18
+   Compiling tokio-util v0.7.19
+   Compiling futures-channel v0.3.34
+   Compiling strsim v0.11.1
+   Compiling ident_case v1.0.1
+   Compiling signal-hook v0.3.18
+   Compiling darling_core v0.24.0
+   Compiling hyper v1.11.0
+   Compiling zerocopy v0.8.56
+   Compiling crc32fast v1.5.0
+   Compiling rustix v0.38.44
+   Compiling tower v0.5.3
+   Compiling darling_macro v0.24.0
+   Compiling hyper-util v0.1.20
+   Compiling tokio-rustls v0.26.4
+   Compiling orca-harness-core v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/harness-core)
+   Compiling instability v0.3.13
+   Compiling adler2 v2.0.1
+   Compiling foldhash v0.1.5
+   Compiling heck v0.5.0
+   Compiling linux-raw-sys v0.4.15
+   Compiling paste v1.0.15
+   Compiling simd-adler32 v0.3.10
+   Compiling bit-vec v0.8.0
+   Compiling allocator-api2 v0.2.21
+   Compiling bit-set v0.8.0
+   Compiling miniz_oxide v0.8.9
+   Compiling hashbrown v0.15.5
+   Compiling strum_macros v0.26.4
+   Compiling itertools v0.13.0
+   Compiling hyper-rustls v0.27.9
+   Compiling signal-hook-mio v0.2.5
+   Compiling tower-http v0.6.11
+   Compiling darling v0.24.0
+   Compiling serde_urlencoded v0.7.1
+   Compiling castaway v0.2.4
+   Compiling indoc v2.0.7
+   Compiling unicode-segmentation v1.13.3
+   Compiling static_assertions v1.1.0
+   Compiling unicode-width v0.1.14
+   Compiling unicode-width v0.2.0
+   Compiling unicode-truncate v1.1.0
+   Compiling compact_str v0.8.2
+   Compiling reqwest v0.12.28
+   Compiling ahash v0.8.12
+   Compiling flate2 v1.1.9
+   Compiling crossterm v0.28.1
+   Compiling strum v0.26.3
+   Compiling lru v0.12.5
+   Compiling fancy-regex v0.16.2
+   Compiling regex v1.13.1
+   Compiling bincode v1.3.3
+   Compiling cassowary v0.3.0
+   Compiling fnv v1.0.7
+   Compiling html-to-markdown-rs v3.11.3
+   Compiling ratatui v0.29.0
+   Compiling rusqlite v0.40.2
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling syntect v5.3.0
+   Compiling orca-harness-dag v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/harness-dag)
+   Compiling smawk v0.3.3
+   Compiling custom_error v1.9.2
+   Compiling orcacode v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/cli)
+   Compiling unicode-linebreak v0.1.5
+   Compiling orca-harness-model-providers v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/model-providers)
+   Compiling textwrap v0.16.2
+   Compiling orca-harness-extensions v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/extensions)
+   Compiling syntect-tui v3.0.6
+   Compiling orca-harness-tools v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/tools)
+   Compiling orca-harness-tool-extensions v0.12.0 (/home/igorb/finecore-reconcile/auth-combined/crates/tool-extensions)
+warning: unused import: `std::process::Command`
+ --> crates/cli/src/tui/clipboard_image.rs:3:5
+  |
+3 | use std::process::Command;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `orcacode` (bin "finecore" test) generated 1 warning (run `cargo fix --bin "finecore" -p orcacode --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 31s
+     Running unittests src/finecore.rs (/home/igorb/finecore-reconcile/target/debug/deps/finecore-4abb40fbc7c6e086)
+
+running 26 tests
+test auth::openai_codex::browser::tests::browser_restart_child ... ok
+test auth::openai_codex::browser::tests::callback_enforces_path_state_host_and_single_completion ... ok
+test auth::openai_codex::browser::tests::callback_exchange_and_persist_complete_with_mock_server ... ok
+test auth::openai_codex::browser::tests::complete_browser_login_uses_manual_fallback_when_port_is_occupied ... ok
+test auth::openai_codex::browser::tests::declined_authorization_returns_an_error_without_disclosing_provider_details ... ok
+test auth::openai_codex::browser::tests::dropped_manual_sender_cancels_and_releases_callback ... ok
+test auth::openai_codex::browser::tests::malformed_existing_credentials_are_not_overwritten ... ok
+test auth::openai_codex::browser::tests::manual_input_wins_without_provider_or_model_calls ... ok
+test auth::openai_codex::browser::tests::matches_pi_browser_authorization_pkce_contract ... ok
+test auth::openai_codex::browser::tests::missing_callback_and_manual_input_times_out ... ok
+test auth::openai_codex::browser::tests::occupied_port_allows_manual_fallback ... ok
+test auth::openai_codex::browser::tests::persistence_failure_is_reported_after_exchange ... ok
+test auth::openai_codex::browser::tests::pi_manual_fallback_rejects_wrong_state_and_empty_codes ... ok
+test auth::openai_codex::browser::tests::token_exchange_failure_does_not_include_provider_response_or_secrets ... ok
+test auth::openai_codex::browser::tests::token_exchange_uses_pkce_grant_and_preserves_synthetic_account ... ok
+test auth::openai_codex::combined_tests::concurrent_refresh_must_not_overwrite_new_browser_login ... ok
+test auth::openai_codex::tests::atomic_persistence_preserves_unknown_fields ... ok
+test auth::openai_codex::tests::cancelled_caller_still_persists_rotated_token ... ok
+test auth::openai_codex::tests::decodes_expiry_and_distinguishes_malformed_auth ... ok
+test auth::openai_codex::tests::failed_refresh_releases_lock_for_retry ... ok
+test auth::openai_codex::tests::forced_refresh_reuses_concurrent_rotation ... ok
+test auth::openai_codex::tests::independent_sources_reuse_rotated_token ... ok
+test auth::openai_codex::tests::missing_auth_is_distinct_and_actionable ... ok
+test auth::openai_codex::tests::refresh_contract_matches_official_codex_json_shape ... ok
+test auth::openai_codex::tests::unauthorized_recovery_coordinates_independent_sources ... ok
+test auth::openai_codex::tests::unauthorized_recovery_reuses_a_concurrently_rotated_token ... ok
+
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 668 filtered out; finished in 1.83s
+

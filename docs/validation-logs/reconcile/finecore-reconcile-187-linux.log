@@ -1,0 +1,29 @@
+   Compiling syn v3.0.3
+   Compiling serde_core v1.0.229
+   Compiling smallvec v1.15.2
+   Compiling parking_lot_core v0.9.12
+   Compiling serde v1.0.229
+   Compiling parking_lot v0.12.5
+   Compiling memchr v2.8.3
+   Compiling serde_derive v1.0.229
+   Compiling tokio-macros v2.7.2
+   Compiling tokio v1.53.1
+   Compiling serde_json v1.0.151
+   Compiling thiserror-impl v2.0.20
+   Compiling thiserror v2.0.20
+   Compiling async-trait v0.1.92
+   Compiling tokio-util v0.7.19
+   Compiling orca-harness-core v0.12.0 (/home/igorb/finecore-reconcile/187/crates/harness-core)
+   Compiling orca-harness-dag v0.12.0 (/home/igorb/finecore-reconcile/187/crates/harness-dag)
+   Compiling orca-harness-tools v0.12.0 (/home/igorb/finecore-reconcile/187/crates/tools)
+   Compiling orca-harness-sandbox-providers v0.12.0 (/home/igorb/finecore-reconcile/187/crates/sandbox-providers)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 27.29s
+     Running unittests src/lib.rs (/home/igorb/finecore-reconcile/target/debug/deps/orca_harness_sandbox_providers-64c84a4cfb2acc11)
+
+running 3 tests
+test local::protect::tests::ancestors_stop_at_the_workspace_and_sort_parents_first ... ok
+test local::protect::tests::directories_are_canonical_or_refused ... ok
+test local::protect::tests::anchored_commands_act_in_place_and_refuse_symlinks ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.02s
+

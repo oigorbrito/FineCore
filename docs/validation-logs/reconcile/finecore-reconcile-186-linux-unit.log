@@ -1,0 +1,21 @@
+   Compiling orcacode v0.12.0 (/home/igorb/finecore-reconcile/186/crates/cli)
+warning: unused import: `std::process::Command`
+ --> crates/cli/src/tui/clipboard_image.rs:3:5
+  |
+3 | use std::process::Command;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `orcacode` (bin "orcacode" test) generated 1 warning (run `cargo fix --bin "orcacode" -p orcacode --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 26.57s
+     Running unittests src/main.rs (/home/igorb/finecore-reconcile/target/debug/deps/orcacode-c5d438dc98580bf6)
+
+running 4 tests
+test headless::provider_error_tests::headless_preserves_plain_errors_and_cancellation ... ok
+test headless::provider_error_tests::headless_reports_rate_limit_with_provider_message_and_retry_hint ... ok
+test headless::provider_error_tests::headless_reports_authentication_failure_without_raw_json ... ok
+test headless::provider_error_tests::headless_unwraps_nested_provider_message ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 672 filtered out; finished in 0.01s
+

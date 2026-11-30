@@ -1,0 +1,35 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling orcacode v0.12.0 (D:\projetos\finecore-reconcile-190\crates\cli)
+warning: unused import: `std::process::Command`
+ --> crates\cli\src\tui\clipboard_image.rs:3:5
+  |
+3 | use std::process::Command;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `PNG_MAGIC` is never used
+ --> crates\cli\src\tui\clipboard_image.rs:6:7
+  |
+6 | const PNG_MAGIC: &[u8] = b"\x89PNG\r\n\x1a\n";
+  |       ^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `interpret` is never used
+  --> crates\cli\src\tui\clipboard_image.rs:45:4
+   |
+45 | fn interpret(success: bool, bytes: Vec<u8>, stderr: &[u8]) -> Result<Option<Vec<u8>>, String> {
+   |    ^^^^^^^^^
+
+warning: `orcacode` (bin "orcacode") generated 3 warnings (run `cargo fix --bin "orcacode" -p orcacode` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 42.33s
+     Running tests\plugin_cli.rs (D:/projetos/finecore-oauth-lock/target\debug\deps\plugin_cli-618f83e901d942b3.exe)
+
+running 1 test
+test python_and_typescript_scaffolds_have_expected_layout_and_do_not_overwrite ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.79s
+
